@@ -9,8 +9,9 @@ This project is a compatibility-focused continuation of CCAster for iOS 15, brin
 <p align="center">
   <img src="assets/cc-overview.png" width="105" />
   <img src="assets/edit-mode.png" width="105" />
-#  <img src="assets/demo.gif" width="105" />
+  <!-- <img src="assets/demo.gif" width="105" /> -->
 </p>
+
 
 ## ✨ Features
 
